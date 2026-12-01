@@ -502,3 +502,6 @@ Automated check-in.
 ### Log Entry: 2026-11-30
 To streamline local setup and remove manual database creation steps in PostgreSQL, we should containerize the web application and PostgreSQL database using Docker Compose. This will standardize the environment for all developers, ensure consistent database configurations across setups, and simplify running database migrations alongside the Django application.
 
+### Log Entry: 2026-12-01
+To simplify the onboarding process and eliminate the need for manual PostgreSQL setup via PgAdmin, we should consider introducing Docker Compose into the repository. Containerizing both the Django application and the PostgreSQL database will allow developers to run migrations and start the server seamlessly with a single command, improving portability and consistency across different development environments.
+
