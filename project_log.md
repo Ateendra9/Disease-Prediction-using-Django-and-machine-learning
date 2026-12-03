@@ -505,3 +505,6 @@ To streamline local setup and remove manual database creation steps in PostgreSQ
 ### Log Entry: 2026-12-01
 To simplify the onboarding process and eliminate the need for manual PostgreSQL setup via PgAdmin, we should consider introducing Docker Compose into the repository. Containerizing both the Django application and the PostgreSQL database will allow developers to run migrations and start the server seamlessly with a single command, improving portability and consistency across different development environments.
 
+### Log Entry: 2026-12-03
+To simplify the onboarding process for new users and prevent manual setup errors, we should containerize the application using Docker and Docker Compose. Currently, setup requires manually creating a PostgreSQL database named 'predico' in PgAdmin prior to running Django migrations. Adding a docker-compose.yml configuration with pre-configured PostgreSQL and Django services will standardize the local environment and allow developers to spin up the entire application stack with a single command.
+
