@@ -511,3 +511,6 @@ To simplify the onboarding process for new users and prevent manual setup errors
 ### Log Entry: 2026-12-04
 Automated check-in.
 
+### Log Entry: 2026-12-05
+To streamline the onboarding process for developers, we should update the database configuration in settings.py to support dynamic environment variables with a fallback to SQLite for local testing. Currently, requiring a manual PostgreSQL setup via pgAdmin creates friction for quick project evaluation. Implementing environment-based configuration using python-dotenv will enhance security by eliminating hardcoded credentials while enabling seamless deployments across different environments.
+
