@@ -514,3 +514,6 @@ Automated check-in.
 ### Log Entry: 2026-12-05
 To streamline the onboarding process for developers, we should update the database configuration in settings.py to support dynamic environment variables with a fallback to SQLite for local testing. Currently, requiring a manual PostgreSQL setup via pgAdmin creates friction for quick project evaluation. Implementing environment-based configuration using python-dotenv will enhance security by eliminating hardcoded credentials while enabling seamless deployments across different environments.
 
+### Log Entry: 2026-12-06
+To simplify local setup for new contributors and avoid manual PostgreSQL and pgadmin configuration steps, we should introduce a Docker Compose configuration that automatically provisions the required 'predico' database alongside the Django backend. Containerizing the application will streamline development environment setup, ensure consistency across different host systems, and remove friction during initial deployment.
+
