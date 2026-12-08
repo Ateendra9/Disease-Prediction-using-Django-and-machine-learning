@@ -520,3 +520,6 @@ To simplify local setup for new contributors and avoid manual PostgreSQL and pga
 ### Log Entry: 2026-12-07
 Automated check-in.
 
+### Log Entry: 2026-12-08
+To improve developer onboarding and simplify local setup, we should refactor the PostgreSQL database configuration in settings.py to read parameters from environment variables rather than relying on hardcoded defaults. Currently, setup requires manually creating a 'predico' database instance, which can lead to connection issues if local PGAdmin or PostgreSQL user credentials differ. Standardizing environment configuration with a .env.example template will streamline local execution and prepare the Django application for seamless deployment to staging environments.
+
