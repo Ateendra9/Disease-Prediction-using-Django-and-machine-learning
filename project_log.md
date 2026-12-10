@@ -526,3 +526,6 @@ To improve developer onboarding and simplify local setup, we should refactor the
 ### Log Entry: 2026-12-09
 To simplify the setup process for new developers, we should automate the PostgreSQL database creation and initialization steps currently detailed in the README. Replacing the manual PgAdmin setup with a Docker Compose configuration or a custom Django management command will streamline environment provisioning and ensure consistent database configurations across different development environments.
 
+### Log Entry: 2026-12-10
+To streamline the setup process for new developers and eliminate the need for manual PostgreSQL database creation via PgAdmin, we should implement environment variable support and provide a Docker Compose configuration. Containerizing the Django backend alongside a pre-configured PostgreSQL service will allow users to launch the prediction platform seamlessly with a single command while standardizing the local development setup.
+
