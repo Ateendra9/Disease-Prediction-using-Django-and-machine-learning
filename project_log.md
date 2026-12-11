@@ -529,3 +529,6 @@ To simplify the setup process for new developers, we should automate the Postgre
 ### Log Entry: 2026-12-10
 To streamline the setup process for new developers and eliminate the need for manual PostgreSQL database creation via PgAdmin, we should implement environment variable support and provide a Docker Compose configuration. Containerizing the Django backend alongside a pre-configured PostgreSQL service will allow users to launch the prediction platform seamlessly with a single command while standardizing the local development setup.
 
+### Log Entry: 2026-12-11
+To simplify the initial setup process for new contributors, we should refactor the PostgreSQL database configuration in settings.py to utilize environment variables via django-environ. Currently, database settings require manual intervention and hardcoded credentials, which increases setup friction. Introducing .env file support will make local development setup more robust, secure credentials, and allow seamless integration with Docker or automated CI/CD pipelines in future updates.
+
