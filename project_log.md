@@ -532,3 +532,6 @@ To streamline the setup process for new developers and eliminate the need for ma
 ### Log Entry: 2026-12-11
 To simplify the initial setup process for new contributors, we should refactor the PostgreSQL database configuration in settings.py to utilize environment variables via django-environ. Currently, database settings require manual intervention and hardcoded credentials, which increases setup friction. Introducing .env file support will make local development setup more robust, secure credentials, and allow seamless integration with Docker or automated CI/CD pipelines in future updates.
 
+### Log Entry: 2026-12-12
+To streamline the setup process and eliminate manual database configuration via PgAdmin, we should consider containerizing the Django application and PostgreSQL database using Docker Compose. This will allow new developers to spin up the entire environment with a single command, ensuring consistency across different operating systems and reducing setup friction.
+
