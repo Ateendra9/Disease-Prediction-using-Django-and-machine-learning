@@ -535,3 +535,6 @@ To simplify the initial setup process for new contributors, we should refactor t
 ### Log Entry: 2026-12-12
 To streamline the setup process and eliminate manual database configuration via PgAdmin, we should consider containerizing the Django application and PostgreSQL database using Docker Compose. This will allow new developers to spin up the entire environment with a single command, ensuring consistency across different operating systems and reducing setup friction.
 
+### Log Entry: 2026-12-13
+To streamline the deployment and local development setup, we plan to refactor the PostgreSQL database configuration in settings.py to utilize environment variables via django-environ. Currently, users must manually set up the local 'predico' database instance and update credentials directly in the codebase. Introducing dynamic environment configuration will simplify local setup, enhance security by preventing committed database credentials, and pave the way for future Docker containerization.
+
