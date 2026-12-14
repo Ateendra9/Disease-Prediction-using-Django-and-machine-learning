@@ -538,3 +538,6 @@ To streamline the setup process and eliminate manual database configuration via 
 ### Log Entry: 2026-12-13
 To streamline the deployment and local development setup, we plan to refactor the PostgreSQL database configuration in settings.py to utilize environment variables via django-environ. Currently, users must manually set up the local 'predico' database instance and update credentials directly in the codebase. Introducing dynamic environment configuration will simplify local setup, enhance security by preventing committed database credentials, and pave the way for future Docker containerization.
 
+### Log Entry: 2026-12-14
+To simplify setup and reduce initial configuration errors, we should transition the PostgreSQL database configuration to use environment variables for credentials and add automated database creation scripts, ensuring seamless migrations and local onboarding.
+
