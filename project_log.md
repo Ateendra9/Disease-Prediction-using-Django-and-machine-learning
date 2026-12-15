@@ -541,3 +541,6 @@ To streamline the deployment and local development setup, we plan to refactor th
 ### Log Entry: 2026-12-14
 To simplify setup and reduce initial configuration errors, we should transition the PostgreSQL database configuration to use environment variables for credentials and add automated database creation scripts, ensuring seamless migrations and local onboarding.
 
+### Log Entry: 2026-12-15
+To streamline the initial setup process for new users, we should consider adding a Docker Compose configuration that automatically spins up the PostgreSQL service alongside the Django backend. Currently, setup requires manually creating a database instance named 'predico' via pgAdmin, which introduces unnecessary friction during local development. Containerizing the database and web application will standardize the environment, automate database creation, and simplify running migrations for new contributors.
+
