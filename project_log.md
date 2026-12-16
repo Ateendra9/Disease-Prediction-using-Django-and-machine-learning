@@ -544,3 +544,6 @@ To simplify setup and reduce initial configuration errors, we should transition 
 ### Log Entry: 2026-12-15
 To streamline the initial setup process for new users, we should consider adding a Docker Compose configuration that automatically spins up the PostgreSQL service alongside the Django backend. Currently, setup requires manually creating a database instance named 'predico' via pgAdmin, which introduces unnecessary friction during local development. Containerizing the database and web application will standardize the environment, automate database creation, and simplify running migrations for new contributors.
 
+### Log Entry: 2026-12-16
+To simplify the local development setup and eliminate manual PostgreSQL configuration steps like creating the 'predico' database in PgAdmin, we should containerize the application using Docker and Docker Compose. Introducing a docker-compose.yml file with pre-configured Django and PostgreSQL services will allow new contributors to spin up the entire environment with a single command, ensuring consistency across different operating systems and streamlining deployment.
+
