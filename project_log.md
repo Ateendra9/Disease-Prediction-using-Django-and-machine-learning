@@ -556,3 +556,6 @@ To simplify local setup and avoid the manual step of creating the 'predico' Post
 ### Log Entry: 2026-12-19
 Automated check-in.
 
+### Log Entry: 2026-12-20
+To streamline the initial setup experience for new developers and users, we should consider adding a Docker Compose configuration that orchestrates both the Django web application and the PostgreSQL database container. Currently, users are required to manually install PostgreSQL and create the 'predico' database via PgAdmin before running migrations. Introducing automated containerization will eliminate these manual database creation steps, handle environment dependencies effortlessly, and simplify the local development environment bootstrap process.
+
