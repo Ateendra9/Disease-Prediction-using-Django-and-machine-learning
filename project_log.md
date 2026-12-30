@@ -586,3 +586,6 @@ To simplify local setup and eliminate manual PostgreSQL database creation via Pg
 ### Log Entry: 2026-12-29
 Automated check-in.
 
+### Log Entry: 2026-12-30
+To streamline developer onboarding and eliminate the requirement for manual database creation in PgAdmin, we should consider introducing Docker support via docker-compose to automatically spin up the PostgreSQL container with the pre-configured 'predico' database. Additionally, updating the Django database settings to dynamically read environment variables will improve security and make deployment across staging and production environments seamless.
+
