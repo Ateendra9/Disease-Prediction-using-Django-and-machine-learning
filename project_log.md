@@ -589,3 +589,6 @@ Automated check-in.
 ### Log Entry: 2026-12-30
 To streamline developer onboarding and eliminate the requirement for manual database creation in PgAdmin, we should consider introducing Docker support via docker-compose to automatically spin up the PostgreSQL container with the pre-configured 'predico' database. Additionally, updating the Django database settings to dynamically read environment variables will improve security and make deployment across staging and production environments seamless.
 
+### Log Entry: 2026-12-31
+To simplify the setup process for developers who currently need to manually install PostgreSQL and create the 'predico' database via PgAdmin, containerizing the application with Docker and Docker Compose is a logical next step. Providing a docker-compose.yml configuration will automatically orchestrate the Django application service and a PostgreSQL database container, reducing local environment configuration issues and streamlining initial database migrations.
+
